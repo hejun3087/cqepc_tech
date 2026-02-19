@@ -13,7 +13,7 @@ public class bubble
  * 冒泡排序算法实现
  * 功能：对整型数组进行升序排序
  * 参数：
- *   arr - 需要排序的整型数组
+ *   arr - 需要排序的整型数
  * 返回值：无（原地排序，直接修改输入数组）
  */
 public static void bubbleSort(int[] arr) {
